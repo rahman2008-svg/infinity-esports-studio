@@ -1,0 +1,6 @@
+{
+  "name": "Infinity Esports Studio",
+  "description": "An interactive, fully featured gaming and esports logo maker, team branding suite, mascot builder, jersey customizer, and name generator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
